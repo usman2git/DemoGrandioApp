@@ -1,1 +1,4 @@
-gradio
+dash
+kagglehub
+pandas
+plotly
